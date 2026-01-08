@@ -29,6 +29,9 @@
 header{
     background-color: #FFF8F3;
     padding: 50px;
+    background: url("../images/developer.png"), url("../images/header_bg.png") #FFF8F3;
+    background-repeat: no-repeat;
+    background-position: top left, bottom right ;
 }
 nav{
     width: 71%;
@@ -47,3 +50,84 @@ nav .manu{
 nav a{
     text-decoration: none;
 }
+#banner{
+    margin: 47px 38px 0 196px ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* border: 1px solid black; */
+    
+}
+.banner-content{
+    max-width: 585px;
+    width: 71%;
+    max-width: 1140px;
+}
+#banner .banner-content h2{
+    font-size: 45px;
+    color: #474747;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+#banner .banner-content h1{
+    font-size: 85px;
+    font-weight: bold;
+    color: #181818;
+    margin-bottom: 20px;
+}
+
+#banner .banner-content p{
+    font-size: 18px;
+    color: #757575;
+    line-height: 30px;
+    margin-bottom: 30px;
+}
+
+#banner .banner-image img{
+    max-width: 584px;
+    vertical-align: middle;
+}
+
+#about{
+    padding-top: 130px;
+}
+
+#about .about-container{
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #FFF8F3;
+    padding: 131px 156px;
+}
+
+#about .section-heading h2{
+    color: #181818;
+    font-size: 35px;
+    font-weight: bold;
+    padding-bottom: 30px;
+}
+
+#about .section-heading p{
+    font-size: 18px;
+    color: #181818;
+    padding-bottom: 30px;
+}
+#about .info{
+    display: flex;
+    justify-content: space-between;
+}
+
+.info .info-card p{
+    font-size: 20px;
+    color: #757575;
+    line-height: 30px;
+}
+.info .info-card h4{
+    font-size: 20px;
+    color: #474747;
+    line-height: 30px;
+    font-weight: bold;
+}
+
